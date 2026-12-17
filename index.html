@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2429.jpeg · รวมไฮไลต์</title>
+  <meta name="description" content="รวมไฮไลต์รูปทั้งหมดของ 2429.jpeg ค้นหาแล้วกดดูใน Instagram ได้เลย">
+  <meta property="og:title" content="2429.jpeg · รวมไฮไลต์">
+  <meta property="og:description" content="ค้นหาไฮไลต์รูปที่ต้องการ แล้วกดดูใน Instagram ได้เลย">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F7F4EF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231C1B19'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23F7F4EF' stroke-width='5'/%3E%3Ccircle cx='47' cy='17' r='3.5' fill='%23C2410C'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1 id="shop-name">2429.jpeg</h1>
+      <p id="shop-tagline" class="tagline"></p>
+    </header>
+
+    <div class="controls" id="controls">
+      <div class="search">
+        <label for="q" class="sr-only">ค้นหาไฮไลต์</label>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="ค้นหา เช่น food, tokyo, อาหาร" autocomplete="off" enterkeyhint="search">
+        <button id="clear" class="clear" type="button" aria-label="ล้างคำค้น" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="หมวดหมู่"></div>
+      <div class="bar">
+        <p id="count" class="count" aria-live="polite"></p>
+        <label for="sort" class="sr-only">เรียงลำดับ</label>
+        <select id="sort" class="sort">
+          <option value="cat">เรียงตามหมวดหมู่</option>
+          <option value="az">ชื่อ: 0–9 → A–Z → ก–ฮ</option>
+          <option value="za">ชื่อ: ฮ–ก → Z–A → 9–0</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="list" class="list" aria-label="รายการไฮไลต์"></section>
+
+    <div id="empty" class="state" hidden>
+      <p class="state-title">ไม่เจอไฮไลต์ที่ค้นหา</p>
+      <p class="state-text">ลองพิมพ์คำอื่น หรือดูทุกหมวดหมู่</p>
+      <button id="reset" class="btn" type="button">ดูทั้งหมด</button>
+    </div>
+
+    <div id="error" class="state" hidden>
+      <p class="state-title">โหลดไม่สำเร็จ</p>
+      <p class="state-text">ลองใหม่อีกครั้ง หรือไปดูไฮไลต์ที่หน้า Instagram ของร้าน</p>
+      <button id="retry" class="btn" type="button">ลองใหม่</button>
+      <a id="error-ig" class="btn btn-ghost" href="https://www.instagram.com/2429.jpeg/" target="_blank" rel="noopener">ไปที่ Instagram</a>
+    </div>
+
+    <footer class="foot">กดที่รายการเพื่อเปิดไฮไลต์ใน Instagram</footer>
+  </main>
+</body>
+</html>

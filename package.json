@@ -1,0 +1,9 @@
+{
+  "name": "ig-highlight-index",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "start": "npx --yes serve -l 3000 ."
+  }
+}
